@@ -18,7 +18,7 @@ public class Storage {
     }
     private static ArrayList<Employee> tryReadContent() throws FileNotFoundException {
         ArrayList<Employee> empList = new ArrayList<>();
-        File file = new File("dolgozok.txt");
+        File file = new File("dolgozok_keves.txt");
         try(Scanner sc = new Scanner(file, "utf-8")) {
             while(sc.hasNext()) {
                 String line = sc.nextLine();
